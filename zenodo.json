@@ -1,0 +1,29 @@
+{
+  "title": "Macachor Invariant Consensus Architecture (MICA v1.2.0): The Three-Axis Epistemic Lattice, Invariant Priority, and Territory Correspondence",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "description": "Normative specification for the Macachor Invariant Consensus Architecture (MICA) v1.2.0. This consolidated revision formalizes the three-axis epistemic lattice: Consensus establishes social acceptance; Invariance establishes structural persistence; Correspondence establishes empirical constraint against independently observed territory. It assigns invariance methodological priority over consensus during structural discovery while preserving the final adjudicative authority of territory. It distinguishes falsifiability across all three axes from correspondence's unique responsibility for territorial adjudication, and retains causal observation lineage, dependency-aware evidence accounting, typed adjudication, query-time falsification, domain-bounded invariance, and explicit Open-zone disclosure. Publication does not certify implementation conformance or empirical validation of any particular invariant.",
+  "creators": [
+    {
+      "name": "Macachor, Christopher",
+      "orcid": "0009-0008-0100-2856",
+      "affiliation": "Macachor Absolute Scalar Research; Scalar Consciousness Research"
+    }
+  ],
+  "keywords": [
+    "Macachor Invariant Consensus Architecture",
+    "MICA",
+    "epistemology",
+    "structural invariance",
+    "consensus",
+    "territory correspondence",
+    "causal provenance",
+    "falsifiability",
+    "AI governance",
+    "empirical validation"
+  ],
+  "language": "eng",
+  "version": "1.2.0",
+  "access_right": "open",
+  "license": "cc-by-4.0"
+}
